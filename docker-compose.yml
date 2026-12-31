@@ -1,0 +1,10 @@
+services:
+  mcp-agent-ops:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Optional real LLM provider; the mock provider needs no key.
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.openai.com/v1}
+    restart: unless-stopped
