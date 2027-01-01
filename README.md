@@ -4,7 +4,7 @@
 agents with approval gates, guardrails, retries, circuit breakers,
 structured tracing and an evaluation harness, locally with zero API keys.
 
-![mcp-agent-ops demo](docs/demo.gif)
+![mcp-agent-ops demo](docs/demo.svg)
 
 > CV line: Built a production-style MCP agent operations toolkit (tool
 > registry, approval gates, prompt-injection guardrails, retry/circuit
